@@ -1,2 +1,24 @@
-# TITAN-v281-Android
-TITAN PRO ANDROID 2.8.1 — Android APK (Chaquopy + Flask). New repo — source zip + data folder + port to be set on next upload.
+# TITAN PRO 2.8.1 AAO — Android APK
+
+TITAN **PRO ANDROID 2.8.1 AAO** as a **self-contained Android APK**.
+
+- Full modular Flask engine via **Chaquopy**
+- Data locked to **Internal Storage / AAO** only
+- Server port **10341** (no conflict with previous Titan APKs)
+- Completely new app icon & logo
+- Path locks neutralized at build time
+
+## Build APK
+
+Source zip `TITAN_PRO_ANDROID_2_8_1_AAO.zip` is already in this repo.
+
+1. Go to **Actions** → **Build Titan 2.8.1 AAO APK** → **Run workflow**
+2. Wait ~15–25 min
+3. Download the APK from **Artifacts** or the **Release**
+
+## Install
+
+1. Install the APK
+2. Grant **All files access** (Android 11+)
+3. Wait 30–90 seconds for the engine to boot
+4. Data & logs: `/storage/emulated/0/AAO/`
